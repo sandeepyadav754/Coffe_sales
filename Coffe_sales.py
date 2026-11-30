@@ -1,2 +1,116 @@
 # Databricks notebook source
-IyBEYXRhYnJpY2tzIG5vdGVib29rIHNvdXJjZQpmcm9tIHB5c3Bhcmsuc3FsLmZ1bmN0aW9ucyBpbXBvcnQqCmZyb20gcHlzcGFyay5zcWwgIGltcG9ydCBTcGFya1Nlc3Npb24gCgojIENPTU1BTkQgLS0tLS0tLS0tLQoKZGYgPSBzcGFyay5yZWFkLmNzdigKICAgICIvVm9sdW1lcy9jb2ZmZV9zYWxlczEvcmF3X2RhdGEvdjEvQ29mZmVfc2FsZXMuY3N2IiwKICAgIGhlYWRlcj1UcnVlLAogICAgaW5mZXJTY2hlbWE9VHJ1ZQopCgpkaXNwbGF5KGRmKQoKIyBDT01NQU5EIC0tLS0tLS0tLS0KCmRmLnNlbGVjdChjb2woImNhc2hfdHlwZSIpKS5kaXNwbGF5KCkKCiMgQ09NTUFORCAtLS0tLS0tLS0tCgpkZi5maWx0ZXIoY29sKCJjYXNoX3R5cGUiKS5pc051bGwoKSkuZGlzcGxheSgpCgojIENPTU1BTkQgLS0tLS0tLS0tLQoKZGYuc2VsZWN0KGNvbCgibW9uZXkiKSkuZGlzcGxheSgpCgojIENPTU1BTkQgLS0tLS0tLS0tLQoKZGYuZmlsdGVyKGNvbCgibW9uZXkiKS5pc051bGwoKSkuZGlzcGxheSgpCgojIENPTU1BTkQgLS0tLS0tLS0tLQoKZGYuc2VsZWN0KGNvbCgiY29mZmVlX25hbWUiKSkuZGlzcGxheSgpCgojIENPTU1BTkQgLS0tLS0tLS0tLQoKZGYuZmlsdGVyKGNvbCgiY29mZmVlX25hbWUiKS5pc051bGwoKSkuZGlzcGxheSgpCgojIENPTU1BTkQgLS0tLS0tLS0tLQoKIyBEQlRJVExFIDEsQ2VsbCA5CmRmLmZpbHRlcihjb2woIm1vbmV5IikuaXNpbigpKS5kaXNwbGF5KCkKCiMgQ09NTUFORCAtLS0tLS0tLS0tCgpkZi5zb3J0KGNvbCgibW9uZXkiKS5kZXNjKCkpLmRpc3BsYXkoKQoKIyBDT01NQU5EIC0tLS0tLS0tLS0KCmRmLnNvcnQoY29sKCJob3VyX29mX2RheSIpLmFzYygpKS5kaXNwbGF5KCkKCiMgQ09NTUFORCAtLS0tLS0tLS0tCgpkZi5kcm9wRHVwbGljYXRlcygpLmRpc3BsYXkoKQoKIyBDT01NQU5EIC0tLS0tLS0tLS0KCmRmLnNlbGVjdChjb2woImNvZmZlZV9uYW1lIikpLmRpc3BsYXkoKQoKIyBDT01NQU5EIC0tLS0tLS0tLS0KCiMgREJUSVRMRSAxLENlbGwgMTQKZGYuZHJvcER1cGxpY2F0ZXMoWyJjb2ZmZWVfbmFtZSJdKS5kaXNwbGF5KCkKCiMgQ09NTUFORCAtLS0tLS0tLS0tCgpkZi5zZWxlY3QoY29sKCJjb2ZmZWVfbmFtZSIpKS5kaXNwbGF5KCkKCiMgQ09NTUFORCAtLS0tLS0tLS0tCgpkZi5kaXN0aW5jdCgpLmRpc3BsYXkoKQoKIyBDT01NQU5EIC0tLS0tLS0tLS0KCmRmLmRyb3BuYSgiYWxsIikuZGlzcGxheSgpCgojIENPTU1BTkQgLS0tLS0tLS0tLQoKZGYuZmlsbG5hKCJhbGwiKS5kaXNwbGF5KCkKCiMgQ09NTUFORCAtLS0tLS0tLS0tCgpkZi5ncm91cGJ5KCJjb2ZmZWVfbmFtZSIpLmFnZyhzdW0oIm1vbmV5IikpLmRpc3BsYXkoKQoKIyBDT01NQU5EIC0tLS0tLS0tLS0KCmRmLmdyb3VwYnkoImNvZmZlZV9uYW1lIikuYWdnKGF2ZygibW9uZXkiKSkuZGlzcGxheSgpCgojIENPTU1BTkQgLS0tLS0tLS0tLQoKIyBEQlRJVExFIDEsQ2VsbCAyMQpkZi5hbGlhcygiYSIpLmpvaW4oZGYuYWxpYXMoImIiKSwgY29sKCJhLmhvdXJfb2ZfZGF5IikgPT0gY29sKCJiLm1vbmV5IiksICJpbm5lciIpLmRpc3BsYXkoKQoKIyBDT01NQU5EIC0tLS0tLS0tLS0KCmRmLmRpc3BsYXkoKQoKIyBDT01NQU5EIC0tLS0tLS0tLS0KCmRmMj1kZgoKIyBDT01NQU5EIC0tLS0tLS0tLS0KCmRmMi5kaXNwbGF5KCkKCiMgQ09NTUFORCAtLS0tLS0tLS0tCgojIERCVElUTEUgMSxDZWxsIDI1CmRmMi53cml0ZSBcCiAgICAuZm9ybWF0KCJkZWx0YSIpIFwKICAgIC5tb2RlKCJvdmVyd3JpdGUiKSBcCiAgICAuc2F2ZUFzVGFibGUoImNvZmZlX3NhbGVzMS5nb2xkMS5jb2ZmZV9zYWxlcyIp
+from pyspark.sql.functions import*
+from pyspark.sql  import SparkSession 
+
+# COMMAND ----------
+
+df = spark.read.csv(
+    "/Volumes/coffe_sales1/raw_data/v1/Coffe_sales.csv",
+    header=True,
+    inferSchema=True
+)
+
+display(df)
+
+# COMMAND ----------
+
+df.select(col("cash_type")).display()
+
+# COMMAND ----------
+
+df.filter(col("cash_type").isNull()).display()
+
+# COMMAND ----------
+
+df.select(col("money")).display()
+
+# COMMAND ----------
+
+df.filter(col("money").isNull()).display()
+
+# COMMAND ----------
+
+df.select(col("coffee_name")).display()
+
+# COMMAND ----------
+
+df.filter(col("coffee_name").isNull()).display()
+
+# COMMAND ----------
+
+# DBTITLE 1,Cell 9
+df.filter(col("money").isin()).display()
+
+# COMMAND ----------
+
+df.sort(col("money").desc()).display()
+
+# COMMAND ----------
+
+df.sort(col("hour_of_day").asc()).display()
+
+# COMMAND ----------
+
+df.dropDuplicates().display()
+
+# COMMAND ----------
+
+df.select(col("coffee_name")).display()
+
+# COMMAND ----------
+
+# DBTITLE 1,Cell 14
+df.dropDuplicates(["coffee_name"]).display()
+
+# COMMAND ----------
+
+df.select(col("coffee_name")).display()
+
+# COMMAND ----------
+
+df.distinct().display()
+
+# COMMAND ----------
+
+df.dropna("all").display()
+
+# COMMAND ----------
+
+df.fillna("all").display()
+
+# COMMAND ----------
+
+df.groupby("coffee_name").agg(sum("money")).display()
+
+# COMMAND ----------
+
+df.groupby("coffee_name").agg(avg("money")).display()
+
+# COMMAND ----------
+
+# DBTITLE 1,Cell 21
+df.alias("a").join(df.alias("b"), col("a.hour_of_day") == col("b.money"), "inner").display()
+
+# COMMAND ----------
+
+df.display()
+
+# COMMAND ----------
+
+df2=df
+
+# COMMAND ----------
+
+df2.display()
+
+# COMMAND ----------
+
+df.display()
+
+# COMMAND ----------
+
+# DBTITLE 1,Cell 25
+df2.write \
+    .format("delta") \
+    .mode("overwrite") \
+    .saveAsTable("coffe_sales1.gold1.coffe_sales")
