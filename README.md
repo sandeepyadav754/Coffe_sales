@@ -56,3 +56,5 @@ Provided insights into yearly revenue performance.
 Transformed raw sales data into meaningful business insights.
 
 Demonstrated an end-to-end ETL and data visualization workflow.
+
+screenshort:-coffee_sales_daishboard_photo.png
